@@ -1,0 +1,8 @@
+toml
+[versions]
+kotlin = "1.9.22" # Use the appropriate Kotlin version for your project
+
+[plugins]
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+# or if you have defined the android gradle plugin (agp) version elsewhere
+# android-application = { id = "com.android.application", version.ref = "agp" }
